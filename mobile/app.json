@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Circana",
+    "slug": "circana",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "backgroundColor": "#2D1B4E"
+    },
+    "ios": { "supportsTablet": true, "bundleIdentifier": "com.circana.app" },
+    "android": { "package": "com.circana.app" },
+    "plugins": ["expo-secure-store"],
+    "extra": {
+      "apiUrl": "http://localhost:8000"
+    }
+  }
+}
